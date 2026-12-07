@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+FrontEnd/node_modules/
+BackEnd/node_modules/
+
+# Build outputs
+FrontEnd/dist/
+FrontEnd/.vite/
+
+# Environment variables
+.env
+BackEnd/.env
+FrontEnd/.env
+
+# OS and IDE noise
+.DS_Store
+*.log
+.vscode/*
+!.vscode/settings.json

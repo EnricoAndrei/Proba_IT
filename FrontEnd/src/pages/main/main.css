@@ -1,109 +1,132 @@
-@import url('https://fonts.googleapis.com/css2?family=Finger+Paint&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-.main-container{
-    height: 200vh;
+.main-container {
     width: 100%;
+    aspect-ratio: 1920 / 2160;
     display: flex;
-    justify-content: center;
-    align-items:baseline;
-    background-image: url('../../assets/homepage\ nelogat\ Desktop.png');
-    background-size: cover;
+    justify-content: flex-start;
+    align-items: center;
+    background-image: url('../../assets/homepage nelogat Desktop.png');
+    background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position: top center;
     flex-direction: column;
     position: relative;
     isolation: isolate;
-    
+    overflow: hidden;
 }
-.Top-container{
-    height: 100vh;
+
+.Top-container {
+    position: relative;
+    flex: 1 0 50%;
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow: hidden;
 }
+
 /* Blocul cu logo si titlu din centru */
-.Center-container{
+.Center-container {
+    position: relative;
+    z-index: 1;
     display: flex;
     flex-direction: column;
-    height:50%;
     width: 90%;
     max-width: 600px;
     justify-content: center;
     align-items: center;
+    padding: 16px 16px clamp(48px, 10%, 110px);
 }
-.title-wrapper{
+
+.title-wrapper {
     color: rgb(20, 20, 20);
     text-align: center;
-    font-family: Finger Paint;
+    font-family: "Finger Paint", cursive;
     font-weight: 600;
-    font-size: clamp(3rem, 12vw, 10rem);
-    vertical-align: middle;
-    padding-top: 0px;
-    padding: 0%;
-    margin-top: 20px;
-    
+    font-size: clamp(2.75rem, 9vw, 7.5rem);
+    line-height: 1.05;
+    padding: 0;
+    margin-top: 12px;
 }
-.Acel-Logo{
+
+.Acel-Logo {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: clamp(150px, 45vw, 350px); 
+    width: clamp(140px, 24vw, 300px);
+    max-width: 100%;
+    height: auto;
     object-fit: contain;
 }
 
 /* Jumatatea de jos */
-.Lower-container{
-    height: 100vh;
+.Lower-container {
+    position: relative;
+    z-index: 1;
+    flex: 1 0 50%;
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: flex-start;
 }
-.Info-wrapper{
+
+.Info-wrapper {
     width: 100%;
-    height:fit-content;
-    text-wrap: initial;
-    font-family: Montserrat;
+    height: fit-content;
+    font-family: "Montserrat", sans-serif;
     font-weight: 600;
-    font-size: 200%;
-    font-style: bold;
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
     text-align: center;
     color: white;
-    background-color: rgb(43,78,214);
-    padding: 20px clamp(16px, 15vw, 35%);
+    background-color: rgb(43, 78, 214);
     display: flex;
     justify-content: center;
     padding-block: 20px;
     padding-inline: max(16px, calc((100% - 34ch) / 2));
 }
-.rama-picture{
-    position: absolute; 
-    inset: 2%;
+
+.rama-picture {
+    position: absolute;
+    inset: clamp(12px, 2%, 28px);
     z-index: 0;
     pointer-events: none;
+    overflow: hidden;
 }
-.rama-default{
+
+.rama-default {
     width: 100%;
-    height: 92vh;
+    height: 100%;
     object-fit: fill;
     display: block;
-    margin-top: 20px;
 }
-@media (max-width: 1024px){
-    .main-container{
-       background-image: url('../../assets/Homepage\ nelogat\ aspect\ mediu.png');
-    }
-    .Center-container{
-        width: 10%;
+
+@media (max-width: 1024px) {
+    .main-container {
+        aspect-ratio: 1180 / 2000;
+        background-image: url('../../assets/Homepage nelogat aspect mediu.png');
     }
 
-}
-@media (max-width: 770px){
-    .main-container{
-        background-image: url('../../assets/Homepage\ nelogat\ Mobil.png');
+    .Center-container {
+        width: 90%;
+        padding-bottom: clamp(64px, 14%, 130px);
     }
-    
-    .Center-container{
-        width: 20%;
+
+    .Acel-Logo {
+        width: clamp(150px, 34vw, 280px);
+    }
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        aspect-ratio: 440 / 1434;
+        background-image: url('../../assets/Homepage nelogat Mobil.png');
+    }
+
+    .Center-container {
+        width: 90%;
+        padding-bottom: clamp(48px, 14%, 96px);
+    }
+
+    .Acel-Logo {
+        width: clamp(130px, 42vw, 220px);
     }
 }

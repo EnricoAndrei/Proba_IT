@@ -1,0 +1,229 @@
+.vlogs-page {
+  width: min(1200px, 92%);
+  margin-inline: auto;
+  padding: clamp(28px, 4vw, 48px) 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.vlogs-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vlogs-title {
+  margin: 0;
+  font-family: "Finger Paint", cursive;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  color: rgb(20, 20, 20);
+}
+
+.vlogs-subtitle {
+  font-size: 1rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.vlogs-controls {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.vlogs-categories {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.vlogs-category-btn {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 2px solid rgb(43, 78, 214);
+  background-color: white;
+  color: rgb(43, 78, 214);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.vlogs-category-btn:hover {
+  background-color: #eef2ff;
+}
+
+.vlogs-category-btn.active {
+  background-color: rgb(43, 78, 214);
+  color: white;
+}
+
+.vlogs-search {
+  flex: 1 1 240px;
+  max-width: 360px;
+  min-width: 0;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 2px solid rgba(43, 78, 214, 0.3);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.95rem;
+  color: rgb(20, 20, 20);
+  background-color: white;
+  outline: none;
+}
+
+.vlogs-search:focus {
+  border-color: rgb(43, 78, 214);
+}
+
+.vlogs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 24px;
+  width: 100%;
+}
+
+.vlog-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background-color: white;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1.5px solid rgba(43, 78, 214, 0.16);
+  box-shadow: 0 4px 14px rgba(2, 27, 44, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vlog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(43, 78, 214, 0.16);
+}
+
+.vlog-card-thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #e2e8f0;
+  overflow: hidden;
+}
+
+.vlog-card-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.vlog-card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: rgb(43, 78, 214);
+  color: white;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.vlog-card-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+}
+
+.vlog-card-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: rgb(20, 20, 20);
+  line-height: 1.35;
+}
+
+.vlog-card-desc {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.vlog-card-meta {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.vlog-card-author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.vlog-card-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.vlog-card-username {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgb(20, 20, 20);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vlog-card-date {
+  font-size: 0.8rem;
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.vlogs-status {
+  padding: 36px 24px;
+  border-radius: 18px;
+  background-color: #f4f7ff;
+  border: 1.5px solid rgba(43, 78, 214, 0.2);
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  color: rgb(43, 78, 214);
+}
+
+.vlogs-status-error {
+  background-color: #ffe5e5;
+  border-color: rgba(155, 28, 28, 0.25);
+  color: #9b1c1c;
+}
+
+@media (max-width: 768px) {
+  .vlogs-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .vlogs-search {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,98 @@
+.navbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 84px;
+  padding: 14px clamp(16px, 4vw, 48px);
+  background-color: rgb(43, 78, 214);
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 1px 14px 0 #021b2c;
+  position: relative;
+  z-index: 10;
+}
+
+.navbar-brand {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.navbar-brand-text {
+  font-family: "Montserrat", sans-serif;
+  color: white;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+}
+
+.navbar-logo {
+  height: clamp(32px, 4vw, 46px);
+  width: auto;
+  display: block;
+}
+
+.navbar-links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: clamp(8px, 2.2vw, 28px);
+}
+
+.navbar-link,
+.navbar-button {
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-link:hover,
+.navbar-button:hover {
+  opacity: 0.85;
+}
+
+.navbar-link.active {
+  border-color: white;
+}
+
+@media (max-width: 1024px) {
+  .navbar-link,
+  .navbar-button {
+    font-size: 1.05rem;
+    padding: 5px 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    min-height: 70px;
+    padding: 10px 14px;
+    border-radius: 0 0 18px 18px;
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .navbar-links {
+    gap: 6px;
+  }
+
+  .navbar-link,
+  .navbar-button {
+    font-size: 0.9rem;
+    padding: 4px 8px;
+  }
+}

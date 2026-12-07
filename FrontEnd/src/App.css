@@ -1,10 +1,1 @@
-.container{
-  height: 100vh;
-  display: flex;
-  /* justify-content: center;
-  align-items: center; */
-  margin: None;
-}
-p{
-  margin: 0px;
-}
+/* Global app-level overrides live in index.css and component stylesheets. */

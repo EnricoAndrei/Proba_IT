@@ -15,7 +15,7 @@ export default function MainPage(){
                 <img src={Acea_Rama_Desktop} alt="" className="rama-default" />
             </picture>
                 <div className="Center-container">
-                    <img src = {Acel_Logo} className = "Acel-Logo" />  
+                    <img src = {Acel_Logo} alt="Logo IT" className = "Acel-Logo" />  
                 <div className = "title-wrapper"> 
                     <p>
                         VLOGS
